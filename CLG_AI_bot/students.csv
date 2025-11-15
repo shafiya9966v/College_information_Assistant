@@ -1,0 +1,201 @@
+roll_number,name,department,year,email,phone,section
+219899,Jack Handa,Electronics,3rd Year,aarnavyogi@example.com,3580540088,C
+213202,Krishna Sharma,Electrical,3rd Year,nirjadubey@example.net,6682264360,B
+217182,Shaurya Tella,Mechanical,2nd Year,ikshita13@example.com,07997009102,C
+214095,Jagvi Wable,Electronics,3rd Year,rattiveer@example.net,04154774400,A
+218058,Zarna Barad,Mechanical,1st Year,fmerchant@example.org,01568828111,C
+218494,Jeevika Balasubramanian,Computer Science,1st Year,hardikdeo@example.org,04070407678,C
+213388,Rohan Walia,Electrical,1st Year,rsavant@example.org,+915019054458,A
+213117,Yochana Sura,Computer Science,1st Year,rajagopalanyatin@example.net,+919648060681,C
+215257,Thomas Vig,Mechanical,1st Year,watika17@example.com,07287504830,B
+218573,Chakrika Nayak,Electrical,4th Year,idika41@example.org,+917357360320,C
+219003,Ladli Shere,Mechanical,3rd Year,pdass@example.net,7356355598,A
+214627,Ronith Ghosh,Computer Science,3rd Year,advik53@example.net,+918402829704,A
+218453,Yauvani Aurora,Electrical,4th Year,malhotralajita@example.net,00291769442,B
+217720,Aadhya Bakshi,Electrical,4th Year,xrana@example.org,+917322334710,A
+215524,Tamanna Mital,Computer Science,1st Year,qsagar@example.net,8455373015,A
+216428,Xiti Nagarajan,Computer Science,1st Year,snehakala@example.net,+911110562993,A
+214657,Qabil Aggarwal,Electrical,4th Year,damyanti56@example.org,+910975368356,C
+218647,Hemani Gupta,Mechanical,1st Year,wasontamanna@example.org,+916588145029,B
+211570,Sai Sandhu,Mechanical,1st Year,krishakala@example.net,08381445246,B
+211879,Chandani Rajan,Mechanical,1st Year,anjali41@example.net,+912336043844,B
+216420,Triya Nath,Electronics,3rd Year,shuklagopal@example.com,5698218930,A
+213492,Balhaar Nagarajan,Mechanical,2nd Year,tanejaishwar@example.com,+911660338588,A
+219474,Faraj Natarajan,Electrical,3rd Year,riya93@example.net,04262780252,C
+211905,Yashodhara Iyer,Computer Science,1st Year,girindraiyengar@example.org,08944665772,C
+218007,Omya Sani,Electronics,2nd Year,mistryabha@example.net,05044410771,C
+219991,Bhavini Munshi,Electronics,4th Year,chadhayuvraj@example.com,04634507773,A
+215038,Kalpit Mangal,Electrical,1st Year,karpeyauvani@example.org,01927717887,C
+213752,Reyansh Khatri,Electrical,3rd Year,amairagupta@example.net,02840412959,C
+219936,Ikbal Kala,Civil,4th Year,bsharaf@example.org,02870054658,C
+212963,Widisha Halder,Electrical,1st Year,onveerbalan@example.org,03613081726,C
+215546,Karan Zachariah,Computer Science,1st Year,hardikmaster@example.net,03914340845,C
+211439,Alexander Mukhopadhyay,Civil,2nd Year,modyfaris@example.net,00836629712,C
+215209,Unnati Datta,Computer Science,2nd Year,uminhas@example.org,9488148945,A
+216646,Bahadurjit Bhardwaj,Electronics,1st Year,alka79@example.org,1713650006,A
+216587,Turvi Tiwari,Civil,2nd Year,atirana@example.org,+918989676466,B
+214744,Avni Dutta,Electrical,3rd Year,mkalita@example.com,0847127704,C
+214532,Amruta Acharya,Electronics,1st Year,hmitra@example.com,3398211686,B
+218642,Oviya Dhar,Mechanical,3rd Year,vdave@example.org,6578864450,A
+212227,Urmi Madan,Mechanical,4th Year,baradmohini@example.com,03086902722,C
+219618,Qasim Mody,Electrical,3rd Year,lankaoni@example.net,05288021378,B
+216232,Ansh Joshi,Mechanical,1st Year,ranbir98@example.com,5352461693,B
+219722,Anamika Badal,Computer Science,4th Year,sameshluthra@example.net,01395424937,A
+219840,Amara Rajagopalan,Electronics,3rd Year,fnanda@example.org,00944522488,A
+215027,Ojasvi Halder,Electrical,4th Year,gautam24@example.com,9150923579,A
+212037,Harini Ahuja,Electrical,1st Year,alkataneja@example.net,04446222504,A
+219575,Chasmum Wagle,Mechanical,2nd Year,ekarajdora@example.com,5721397869,C
+218243,Vanya Sandal,Electronics,1st Year,salviishwar@example.org,+915488961958,C
+217791,Vinaya Choudhary,Mechanical,2nd Year,xkhatri@example.com,+917523081161,A
+213063,Jairaj Borah,Civil,3rd Year,doshiunni@example.net,3199057858,C
+214562,Ronith Shankar,Electronics,1st Year,duttaqushi@example.com,2346706556,B
+215460,Omaja Comar,Civil,3rd Year,bsem@example.com,+913250827453,B
+219073,Girish Sethi,Electrical,3rd Year,ishwarbahl@example.com,08375825571,C
+217841,Vamakshi Kaul,Electronics,3rd Year,ekanta47@example.net,00997061659,A
+219684,Kiaan Munshi,Civil,1st Year,tsabharwal@example.com,03571860476,B
+211411,Yoshita Seshadri,Civil,3rd Year,mangaladya@example.org,+912189039012,C
+217131,Krishna Dar,Electronics,1st Year,sodhihemangini@example.com,+912685891901,A
+212004,Lucky Kohli,Computer Science,3rd Year,ekavirdash@example.net,+912990042470,B
+215243,George Thaker,Civil,3rd Year,diptakanda@example.com,+919405793788,C
+215625,Sanya Dalal,Electrical,4th Year,anadkarni@example.org,5393833653,A
+213818,Triveni Sathe,Computer Science,4th Year,inagarajan@example.org,+912019517223,C
+217664,Caleb Chaudhuri,Mechanical,2nd Year,ughose@example.com,04560885051,C
+215499,Laban Kota,Civil,1st Year,nagilipika@example.com,+914689346410,A
+218545,Dhruv Wable,Electronics,1st Year,abhiramchanda@example.net,05500343207,C
+219032,Udarsh Iyer,Electrical,1st Year,bishakha20@example.net,08499152694,C
+212374,Hardik Pandey,Electrical,2nd Year,benjaminpatla@example.org,07923493381,A
+217286,Chatresh Gandhi,Electrical,1st Year,echawla@example.org,+916579301365,A
+217966,Falan Madan,Civil,1st Year,alka68@example.net,9865509622,C
+214908,Darsh Batta,Electrical,3rd Year,krishnagolla@example.com,02467944867,B
+215042,Jeet Sane,Computer Science,1st Year,advaith31@example.org,0567329330,C
+215879,Indali Khare,Computer Science,2nd Year,atiwadhwa@example.net,03510727872,A
+212974,Ria Bhatia,Civil,4th Year,dnatt@example.org,3272857288,C
+214476,Warjas Ahuja,Mechanical,1st Year,zashilbadami@example.net,2168664839,B
+219312,Bhanumati Borde,Computer Science,2nd Year,tahuja@example.org,+916442318345,A
+214581,Dev Wason,Computer Science,2nd Year,yatan55@example.org,+919667701835,C
+216596,Harinakshi Gokhale,Electronics,1st Year,praneel28@example.net,05601380086,C
+213031,Tristan Sehgal,Mechanical,1st Year,subramaniamom@example.net,06654668881,B
+216825,Max Tiwari,Electrical,1st Year,lsood@example.org,1771261918,C
+219308,Avi D’Alia,Electrical,1st Year,vinaya67@example.org,04693431217,C
+212783,Anika Bhatti,Mechanical,3rd Year,aadhyasant@example.org,04956241692,A
+216392,Chasmum Balay,Electrical,4th Year,vrittiratta@example.net,00205943628,A
+212766,Aarnav Nagy,Mechanical,2nd Year,gmahajan@example.com,07418970091,A
+217676,Udant Kapoor,Electrical,3rd Year,wsarma@example.org,+913407494615,C
+215712,Tanveer Narula,Electrical,4th Year,datechatresh@example.org,+912687617512,A
+216759,Vedant Sarin,Electrical,1st Year,ucchalyogi@example.com,8650107954,A
+217220,Forum Kale,Mechanical,4th Year,zprabhakar@example.org,06821813196,C
+219914,Bhanumati Gill,Electronics,3rd Year,falak83@example.org,+911685990229,A
+216690,Dev Divan,Mechanical,1st Year,purohitsarthak@example.com,04451180493,A
+217135,Rohan Gour,Computer Science,1st Year,rattirachana@example.com,00405848488,B
+214223,Eiravati Gill,Computer Science,4th Year,eiravatichada@example.org,+918145201791,A
+218871,Rachit Grover,Mechanical,1st Year,sarnavidhi@example.net,9591598142,C
+215987,Unnati Bath,Civil,1st Year,kalaekiya@example.com,2164059061,B
+211784,Warda Shroff,Mechanical,1st Year,voranihal@example.net,05519194775,A
+217987,Panini Gopal,Electronics,2nd Year,krishlibni@example.net,05921913704,B
+212361,Ikshita Chokshi,Mechanical,1st Year,dewankrishna@example.net,+914390917373,B
+214366,Urmi Rajagopal,Electrical,1st Year,brahmbhattyutika@example.com,02684307614,A
+214498,Kevin Gokhale,Computer Science,2nd Year,tarak98@example.com,08815023613,B
+211100,Azaan Deo,Electronics,4th Year,gkara@example.org,0675605747,B
+215558,Maanas Balan,Mechanical,2nd Year,salvitripti@example.net,07904987758,B
+216144,Hardik Lala,Electronics,2nd Year,anamika88@example.com,02617256201,A
+212429,Fariq Chacko,Civil,2nd Year,chanchalkhanna@example.com,6049774332,A
+211904,Rayaan Mangat,Electronics,1st Year,vdeep@example.net,+919167041657,C
+211913,Urvashi Bassi,Civil,3rd Year,qbhakta@example.com,+915833218189,C
+215125,Ijaya Ratti,Mechanical,3rd Year,pahal07@example.net,+919634844750,B
+214222,Pranav Murthy,Computer Science,4th Year,trivediaarush@example.org,+918265498938,A
+219436,Amara Sathe,Computer Science,2nd Year,routvihaan@example.net,4142456529,A
+213431,Yatin Sehgal,Mechanical,3rd Year,charankannan@example.org,4386942410,C
+216568,Anusha Wadhwa,Civil,1st Year,lakshitnarasimhan@example.com,03339921669,B
+214076,Bhavani Doshi,Civil,2nd Year,balveer49@example.org,05603971760,A
+218527,Yashawini Bassi,Electronics,4th Year,zbadami@example.com,+915498074451,C
+215525,Advay Goel,Civil,3rd Year,kbumb@example.org,01574001423,B
+214753,Hemani Vohra,Civil,2nd Year,wmannan@example.com,0815250748,B
+214723,Gaurangi Buch,Electrical,2nd Year,pborra@example.net,04722843422,A
+215085,Advaith Chander,Electronics,2nd Year,oscar50@example.com,+915108852863,B
+216963,Girindra Manda,Electrical,2nd Year,sanyapingle@example.org,+918013707412,B
+219872,Fitan Pillay,Mechanical,3rd Year,pbaral@example.net,03516160630,B
+212185,Turvi Hari,Computer Science,4th Year,hiteshaggarwal@example.net,02902055311,B
+216878,Amrita Ramesh,Civil,2nd Year,gabrielsaran@example.com,+912740642427,C
+215991,Idika Baria,Mechanical,4th Year,chaudharyalka@example.net,+919293471705,A
+212382,Hiral Wagle,Mechanical,3rd Year,ekajabrar@example.org,+914972682741,A
+219607,Rachita Natarajan,Electronics,1st Year,enagar@example.org,04815102490,A
+211218,Anvi Zacharia,Computer Science,1st Year,dalbir82@example.net,+917268790219,A
+219583,Samarth Joshi,Computer Science,3rd Year,tanveerbora@example.org,03112791031,B
+213628,Anusha Arora,Electrical,3rd Year,uroy@example.org,+913135516327,A
+216680,Ranveer Srivastava,Electrical,1st Year,ichakraborty@example.net,05209000441,A
+211114,Chandani Acharya,Mechanical,3rd Year,udant17@example.org,+917939887488,A
+218943,Ekbal Palan,Computer Science,3rd Year,qdugar@example.net,8550969759,B
+214685,Hemang Deep,Civil,1st Year,bakhshi17@example.com,07032177490,B
+212275,Girish Chahal,Civil,4th Year,prakashdominic@example.org,0746383791,A
+215983,Meera Mann,Mechanical,2nd Year,rudra97@example.org,00159715247,C
+214677,Dakshesh Chana,Computer Science,3rd Year,sgoel@example.com,+915941573242,C
+218049,Mohini Munshi,Civil,2nd Year,rameshpranav@example.net,+917733813641,C
+219703,Warjas Dixit,Computer Science,2nd Year,kalpit80@example.net,+919860977678,C
+211011,Vamakshi Patil,Civil,3rd Year,dararudra@example.org,03588481126,C
+216632,Maanav Raju,Computer Science,3rd Year,radhika49@example.com,5389406642,A
+219123,Siddharth Rout,Computer Science,4th Year,abdul50@example.com,07826102906,C
+217089,Leela Ahluwalia,Civil,4th Year,qadimkhare@example.com,08159057808,B
+216840,Charles Vala,Civil,3rd Year,nidranarang@example.org,+914289615286,C
+216003,Yashica Bhagat,Electrical,2nd Year,fchandra@example.org,02642917079,A
+215566,Anika Chana,Mechanical,4th Year,charita21@example.net,9454314827,C
+216090,Adya Sabharwal,Computer Science,1st Year,tanishmohan@example.org,4015537292,B
+215400,Chaaya Jayaraman,Electrical,3rd Year,tarakchatterjee@example.net,5477821487,B
+215593,Nirja Deo,Civil,2nd Year,qushikadakia@example.com,5593762230,A
+216438,Brinda Sandal,Electronics,2nd Year,randhawaharini@example.org,+912138533225,B
+217775,Reva Rege,Electrical,3rd Year,egoswami@example.net,+914716572539,B
+216505,Tripti Pandit,Electrical,2nd Year,dugarishani@example.org,01654357593,C
+211534,Vyanjana Mani,Electronics,2nd Year,sanaya98@example.net,0546182633,B
+216165,Darika Panchal,Electrical,2nd Year,athaker@example.com,+915196507677,A
+215856,Aarav Saraf,Electronics,2nd Year,ebehl@example.org,00744902961,B
+219338,Turvi Varma,Electronics,3rd Year,upasna69@example.net,+915643153803,B
+211297,Pushti Bains,Electronics,3rd Year,pdeo@example.net,04068416856,C
+215832,Vamakshi Kakar,Mechanical,3rd Year,ekajamistry@example.com,2184047277,C
+218562,Tamanna Mallick,Electrical,2nd Year,kavya11@example.org,+919423718122,C
+217151,Baghyawati Karnik,Civil,4th Year,sarrafjackson@example.org,00289406115,C
+218186,Ishanvi De,Electronics,4th Year,qganesan@example.com,02420987776,C
+218329,Upkaar Ghosh,Electronics,3rd Year,harita70@example.net,+913153701728,C
+214630,Qarin Kala,Civil,2nd Year,saniwarinder@example.com,04836488950,C
+211486,Udant Choudhury,Electronics,1st Year,reddysanaya@example.net,+910666275865,B
+217141,Vaishnavi Barad,Civil,3rd Year,unnatikala@example.org,+918340292266,C
+212183,Ayushman Rattan,Electrical,2nd Year,apall@example.com,02193832249,A
+217170,Pushti Chad,Computer Science,4th Year,sudikshamani@example.net,+917504759267,A
+217292,Irya Magar,Electrical,4th Year,toorekaraj@example.com,8723700137,A
+212889,Nirja Andra,Mechanical,1st Year,kevin70@example.com,08559955485,C
+215506,Baghyawati Kata,Electrical,2nd Year,shivanshdalia@example.com,+919575470570,C
+217947,Vasatika Dash,Mechanical,1st Year,leela23@example.org,+915691874691,A
+214272,Michael Nair,Civil,1st Year,uprabhakar@example.com,+913364278902,C
+217622,Rachana Bahri,Electrical,3rd Year,dakshareddy@example.net,+910060889092,B
+216120,Luke Som,Mechanical,2nd Year,hemangini19@example.com,+919763157623,B
+215581,Sachi Gokhale,Civil,3rd Year,jvirk@example.com,03701031375,B
+218804,Hritik Edwin,Civil,4th Year,vasanacomar@example.org,00469952894,A
+215834,Rudra Gole,Civil,4th Year,khalsaqasim@example.com,08991699646,B
+211062,Libni Murty,Mechanical,4th Year,kamala00@example.org,+910406616929,C
+216048,Harrison Mander,Mechanical,3rd Year,frado10@example.com,01734134233,A
+217117,Gautami Parmer,Civil,3rd Year,ranbirrattan@example.net,3464403800,A
+217273,Bhavini Dar,Mechanical,2nd Year,noah54@example.org,+911371197367,C
+213946,Girish Om,Computer Science,2nd Year,vidhi85@example.org,+911235676155,C
+219788,Ishaan Bhatt,Electronics,3rd Year,singhalyatin@example.com,+915718155256,B
+216825,Qadim Pandit,Mechanical,1st Year,harimanthan@example.org,06191986638,B
+218477,Arjun Palla,Computer Science,3rd Year,anvi12@example.org,1292413959,B
+215114,Aarna Sahni,Civil,4th Year,chavvibarman@example.com,+910850455379,B
+212133,Gagan Gole,Computer Science,2nd Year,manya48@example.net,+919015478361,A
+219785,Jason Barad,Mechanical,4th Year,rachitgill@example.net,+919497069185,A
+211935,Wriddhish Rajan,Computer Science,2nd Year,reddychaaya@example.com,5591613082,A
+212409,Omaja Prabhu,Electronics,1st Year,shravyawason@example.org,02466660410,C
+211916,Nidhi Rama,Computer Science,1st Year,ekansh13@example.net,00714616804,C
+217257,Amrita Rastogi,Electrical,3rd Year,ojas70@example.net,+916351996661,A
+213177,Nachiket Lall,Computer Science,2nd Year,patrickagarwal@example.com,05107947284,B
+213309,Ranbir Tata,Computer Science,1st Year,deepakannan@example.net,3489586371,B
+214897,Chanakya Khalsa,Civil,4th Year,hredhaan10@example.org,03840658198,B
+211831,Chakrika Rastogi,Electrical,2nd Year,bariayatin@example.net,+910744335238,A
+213286,Jack Banik,Computer Science,2nd Year,onveer80@example.net,+916752695917,B
+217674,Hritik Lata,Civil,4th Year,boaseyochana@example.com,9718239373,A
+219463,Pavani Bedi,Mechanical,3rd Year,borrarachita@example.net,9301321261,C
+211423,Mekhala Chahal,Electronics,2nd Year,watikabhasin@example.org,3409647416,B
+213453,Balveer Sani,Electrical,1st Year,lekha09@example.net,0156309049,B
+219938,Amaira Shetty,Civil,1st Year,qmani@example.net,+913581546024,C
+214236,Zayan Swaminathan,Electrical,1st Year,sudikshaparikh@example.org,9251176217,C
+211165,Vyanjana Parmer,Electrical,3rd Year,samuelbala@example.org,+917107792343,C
+216933,Anirudh Suresh,Computer Science,2nd Year,oviya94@example.net,4398849014,A
+211553,Simon Venkatesh,Mechanical,3rd Year,kiaanwason@example.org,+913647131164,C
+214876,Chakrika Deol,Civil,2nd Year,jeetsom@example.com,09025416174,A

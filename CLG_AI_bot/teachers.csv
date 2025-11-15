@@ -1,0 +1,51 @@
+id,name,department,designation,specialization,email,phone,office_hours
+T001,Yashawini Varghese,Computer Science,Assistant Professor,Machine Learning,hanand@example.org,+914624745884,15:00 - 17:00
+T002,Ojas Deshmukh,Electrical,Lecturer,Operating Systems,krisha57@example.com,7523100078,12:00 - 16:00
+T003,Michael D’Alia,Electrical,Associate Professor,Database Systems,pbhatia@example.net,04383965644,14:00 - 16:00
+T004,Vedant Deo,Electronics,Assistant Professor,Data Structures,wsachdev@example.com,3513988301,9:00 - 16:00
+T005,Charan Arya,Civil,Assistant Professor,Embedded Systems,nihallal@example.org,04109403754,12:00 - 16:00
+T006,Damyanti Ramaswamy,Civil,Professor,Database Systems,chackojason@example.org,+914971985290,14:00 - 17:00
+T007,Jagat Kannan,Mechanical,Associate Professor,Computer Networks,theodore63@example.net,6898341509,10:00 - 16:00
+T008,Yashawini Batta,Electronics,Assistant Professor,Machine Learning,urishilla31@example.com,+919269500301,12:00 - 18:00
+T009,Aahana Ratti,Civil,Associate Professor,Data Structures,aryagaurangi@example.com,+910079379456,12:00 - 18:00
+T010,Aryan Sodhi,Electronics,Lecturer,Computer Networks,draman@example.com,01769691715,13:00 - 17:00
+T011,Harshil Bajaj,Mechanical,Lecturer,Web Development,muttirudra@example.net,03795113242,12:00 - 16:00
+T012,Avi Naidu,Electrical,Professor,Machine Learning,abhimanyupatla@example.org,+910001161339,10:00 - 16:00
+T013,Odika Jaggi,Computer Science,Lecturer,Computer Networks,faqid02@example.org,07206241154,13:00 - 18:00
+T014,Kala Kumer,Electrical,Assistant Professor,Data Structures,dasguptajhalak@example.com,3094604308,11:00 - 16:00
+T015,Oviya Natt,Civil,Lecturer,Computer Networks,hemang47@example.org,5511394703,9:00 - 18:00
+T016,Champak Puri,Electrical,Professor,Computer Networks,palgarima@example.net,5492270496,12:00 - 16:00
+T017,Yagnesh Chakraborty,Computer Science,Associate Professor,Database Systems,hredhaan03@example.net,06753239367,9:00 - 16:00
+T018,Meera Chand,Computer Science,Associate Professor,Machine Learning,abhiram78@example.com,9923719153,15:00 - 17:00
+T019,Upma Sinha,Civil,Lecturer,Embedded Systems,yashasviaurora@example.com,3835494179,13:00 - 18:00
+T020,Parth Shankar,Mechanical,Lecturer,Web Development,mdin@example.com,01599302739,10:00 - 18:00
+T021,Upma Shere,Computer Science,Lecturer,Computer Networks,bishakha86@example.net,4311449608,10:00 - 18:00
+T022,Eshana Narang,Electronics,Professor,Computer Networks,qushisarna@example.com,7618971190,10:00 - 16:00
+T023,Farhan Mane,Electronics,Assistant Professor,Database Systems,kalasachi@example.org,1355423527,10:00 - 17:00
+T024,Zaid Kala,Electrical,Associate Professor,Digital Electronics,pallupadhriti@example.org,+916221731706,15:00 - 17:00
+T025,Jagat Gour,Electrical,Professor,Embedded Systems,theodore98@example.net,07019511094,11:00 - 16:00
+T026,Sanya Zacharia,Computer Science,Assistant Professor,Web Development,maya14@example.org,02709080308,12:00 - 16:00
+T027,Varenya Palla,Mechanical,Assistant Professor,Embedded Systems,ipatla@example.org,1288762428,9:00 - 18:00
+T028,Ikbal Lal,Electronics,Assistant Professor,Data Structures,sankarandominic@example.org,06211527688,12:00 - 18:00
+T029,Ranveer Goel,Electrical,Associate Professor,Machine Learning,advaydalia@example.org,03607367707,9:00 - 18:00
+T030,Timothy Ramesh,Mechanical,Associate Professor,Web Development,janani50@example.net,+911988055411,12:00 - 16:00
+T031,Harini Goyal,Mechanical,Professor,Operating Systems,cchokshi@example.com,7663068767,9:00 - 17:00
+T032,Alka Issac,Electrical,Associate Professor,Database Systems,ayushman08@example.org,+911504110581,15:00 - 18:00
+T033,Fariq Jha,Civil,Lecturer,Data Structures,krishpillay@example.net,02745435195,12:00 - 16:00
+T034,Ronith Manne,Mechanical,Assistant Professor,Digital Electronics,umangchoudhury@example.net,02123622992,9:00 - 17:00
+T035,Yasti Rege,Mechanical,Professor,Operating Systems,dayamai00@example.org,01904277656,12:00 - 17:00
+T036,Chaitaly Varty,Electronics,Lecturer,Digital Electronics,praneeltata@example.net,6067716568,9:00 - 18:00
+T037,Joshua Jhaveri,Civil,Lecturer,Database Systems,csarkar@example.org,5049190204,12:00 - 17:00
+T038,Christopher Sane,Electrical,Lecturer,Machine Learning,lshetty@example.com,03125388426,15:00 - 18:00
+T039,Amara Chana,Civil,Lecturer,Operating Systems,kaijaggi@example.org,02378506547,13:00 - 16:00
+T040,Varenya Rai,Mechanical,Professor,Digital Electronics,osodhi@example.net,+910886048075,12:00 - 18:00
+T041,Max Munshi,Electrical,Lecturer,Machine Learning,harishpillay@example.org,6518620910,9:00 - 18:00
+T042,Amara Date,Electronics,Associate Professor,Embedded Systems,vsamra@example.net,1607316003,9:00 - 18:00
+T043,Faqid Sahni,Civil,Professor,Embedded Systems,gourranbir@example.org,03188150182,12:00 - 17:00
+T044,Omya Dhar,Electronics,Associate Professor,Computer Networks,atwalpavani@example.org,00383724346,12:00 - 17:00
+T045,Hemani Khosla,Electronics,Lecturer,Embedded Systems,williamkhanna@example.com,07211045038,11:00 - 18:00
+T046,Urvi Sani,Mechanical,Professor,Operating Systems,revakoshy@example.org,1483485020,10:00 - 18:00
+T047,Rushil Mani,Electrical,Professor,Web Development,aggarwaloeshi@example.org,+918767943676,9:00 - 17:00
+T048,Dhruv Vohra,Electrical,Lecturer,Digital Electronics,vihaankonda@example.com,09903591354,9:00 - 16:00
+T049,Banjeet Contractor,Computer Science,Lecturer,Computer Networks,jasmitkulkarni@example.net,08784750721,10:00 - 16:00
+T050,Lopa Savant,Mechanical,Lecturer,Web Development,samaradha@example.net,+916130720603,12:00 - 18:00
